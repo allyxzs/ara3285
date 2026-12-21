@@ -1,0 +1,10 @@
+name: ara3285
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tool Sharpening Project Planner — plans how much abrasive stone a tool sharpening project needs, with waste allowance and cost (ARA 3285, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3285:
+    main: src/main.cr
